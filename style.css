@@ -1,0 +1,144 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f9;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 600px; /* aumentei de 480px para 600px para comportar tabelas e boleta */
+  margin: 40px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.hidden {
+  display: none;
+}
+
+h1, h2, h3 {
+  text-align: center;
+  color: #FF6600;
+  margin-bottom: 10px;
+}
+
+form label {
+  display: block;
+  margin-top: 10px;
+  color: #333;
+}
+
+form input,
+select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-sizing: border-box;
+}
+
+.btn,
+.btn-voltar {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  background: #FF6600;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn:hover {
+  background: #e65c00;
+}
+
+.btn-voltar {
+  background: #888;
+}
+
+.btn-voltar:hover {
+  background: #666;
+}
+
+.btn:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+.mensagem {
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+.erro {
+  color: red;
+}
+
+.sucesso {
+  color: green;
+}
+
+/* Barra de força da senha */
+.barra-forca {
+  height: 6px;
+  background: #ddd;
+  border-radius: 3px;
+  margin-top: 5px;
+}
+
+.forca-1 { background-color: red; width: 25%; }
+.forca-2 { background-color: orange; width: 50%; }
+.forca-3 { background-color: yellowgreen; width: 75%; }
+.forca-4 { background-color: green; width: 100%; }
+
+/* Logo centralizada e redimensionada */
+.logo-container {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.logo-container img {
+  width: 100px;
+  height: auto;
+}
+
+/* Tabelas */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+table th, table td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: center;
+}
+
+table thead {
+  background-color: #f0f0f0;
+  font-weight: bold;
+}
+
+/* Estilo da senha com ícone */
+.senha-wrapper {
+  display: flex;
+  align-items: center;
+}
+
+.senha-wrapper input {
+  flex: 1;
+}
+
+.toggleSenha {
+  margin-left: 8px;
+  cursor: pointer;
+  font-size: 18px;
+}
+
